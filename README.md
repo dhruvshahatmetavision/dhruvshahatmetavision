@@ -1,5 +1,5 @@
 <div align="center">
-  <img height="150" src="https://marketinginsidergroup.com/wp-content/uploads/2023/09/200.gif"  />
+  <img height="150" src="Meta logo animation.gif"  />
 </div>
 
 ###
